@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd /c:*)",
+      "Bash(node --version:*)",
+      "Bash(npm:*)",
+      "Bash(echo:*)",
+      "Bash(npx playwright:*)",
+      "Bash(python3:*)",
+      "Bash(python -c:*)"
+    ]
+  }
+}

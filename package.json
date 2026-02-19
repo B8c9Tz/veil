@@ -1,0 +1,40 @@
+{
+  "name": "veil",
+  "version": "1.0.0",
+  "description": "Veil — Claude Code skill that lifts the JavaScript veil on shared LLM conversations (Claude.ai, ChatGPT, Perplexity, Gemini, and more)",
+  "main": "src/browser.js",
+  "bin": {
+    "veil": "src/browser.js"
+  },
+  "scripts": {
+    "setup": "npm install && npx playwright install chromium",
+    "install-browsers": "npx playwright install chromium",
+    "browse": "node src/browser.js",
+    "test": "node src/browser.js --self-test"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "veil",
+    "claude-code",
+    "claude-code-skill",
+    "claude-code-command",
+    "playwright",
+    "headless-browser",
+    "llm",
+    "chatgpt",
+    "claude",
+    "perplexity",
+    "conversation-extractor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/B8c9Tz/veil"
+  }
+}
